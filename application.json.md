@@ -1,3 +1,5 @@
+This file describes the application.
+
 ```json
 {
 	"name":	"Application",
