@@ -80,7 +80,7 @@ For example, for a steam game:
 ```
 
 ### Pre/Post install hooks
-With the pre/post install hooks, you can specify a function which is executed before/after the installation. This is especially useful to set DLL overrides.
+With the pre/post install hooks, you can specify a function which is executed before/after the installation. This is especially useful to set DLL overrides. By default, the pre/post install hooks do nothing.
 
 For example, in the script for "Assassin’s Creed: Brotherhood":
 ```javascript
@@ -93,3 +93,13 @@ new SteamScript()
         wine.crypt32();
         wine.d3dx9();
     })
+
+### Wine settings
+Specific wine version:
+```javascript
+    .wineVersion("1.9.23")
+```
+Specific wine architecture ("x86" or "amd64"):
+```javascript
+    .wineArchitecture("x86")
+```
