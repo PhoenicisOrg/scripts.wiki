@@ -5,6 +5,7 @@ __Content__
      * [ZipScript](#zipscript)
      * [Advanced](#advanced)
 * [Custom script](#custom-script)
+* [Debug](#debug)
 
 # QuickScript
 
@@ -149,3 +150,9 @@ setupWizard.close();
 ```
 
 You can take [Internet Explorer 7.0](https://github.com/PlayOnLinux/Scripts/blob/master/Internet/Internet%20Explorer%207.0/Online/script.js) as an example.
+
+# Debug
+To print debug output, simply use:
+```javascript
+print("Debug output");
+```
