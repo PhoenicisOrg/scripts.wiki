@@ -81,6 +81,7 @@ For example, for a steam game:
 
 ### Pre/Post install hooks
 With the pre/post install hooks, you can specify a function which is executed before/after the installation. This is especially useful to set DLL overrides. By default, the pre/post install hooks do nothing.
+You can find the complete list of available verbs [here](https://github.com/PlayOnLinux/Scripts/tree/master/Functions/Verbs).
 
 For example, in the script for "Assassin’s Creed: Brotherhood":
 ```javascript
