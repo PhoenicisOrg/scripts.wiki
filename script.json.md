@@ -9,3 +9,21 @@ This file describes the script.
 	"requiresNoCD": false
 }
 ```
+
+### scriptName
+Name of the script. Typical values are:
+* Steam: script installs a game from Steam
+* Online: script downloads the application from the Internet
+
+### compatibleOperatingSystems
+Operating systems which the script is known to work with. Can be:
+* MACOSX
+* LINUX
+
+### testingOperatingSystems
+Operating systems for which the script is in beta. Should be set if you are unsure that the script will run properly for everybody (like if it requires a huge amount of hack, or if it is not compatible with a any graphics cards, etc...). Takes the same values as [compatibleOperatingSystems](#compatibleOperatingSystems).
+
+### free
+The application can be downloaded for free (free as in beer).
+
+### requiresNoCD
