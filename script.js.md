@@ -106,3 +106,38 @@ Specific wine architecture ("x86" or "amd64"):
 ```javascript
     .wineArchitecture("x86")
 ```
+
+# Custom script
+If the QuickScript is not sufficient for you, you can still write a custom script which will give you control over the complete installation process.
+
+The frame for a custom script looks like this:
+```javascript
+include(["Functions", "Engines", "Wine"]);
+include(["Functions", "Shortcuts", "Wine"]);
+
+var application = "Application name"
+
+var setupWizard = SetupWizard(application);
+
+setupWizard.presentation(application, "Editor", "http://applicationhomepage.com", "script author");
+
+var wine = new Wine()
+    .wizard(setupWizard)
+    .architecture("x86")
+    .version(LATEST_STABLE_VERSION)
+    .prefix(application)
+    .luna()
+    .run("your command")
+    .wait();
+
+new WineShortcut()
+    .name(application)
+    .prefix(application)
+    .search("application.exe")
+    .miniature(["category", "application"])
+    .create();
+
+setupWizard.close();
+```
+
+You can take [Internet Explorer 7.0](https://github.com/PlayOnLinux/Scripts/blob/master/Internet/Internet%20Explorer%207.0/Online/script.js) as an example.
