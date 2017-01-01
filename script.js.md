@@ -1,3 +1,11 @@
+__Content__
+* [QuickScript](#quickscript)
+     * [SteamScript](#steamscript)
+     * [InstallerScript](#installerscript)
+     * [ZipScript](#zipscript)
+     * [Advanced](#advanced)
+* [Custom script](#custom-script)
+
 # QuickScript
 
 The QuickScript should be sufficient for the vast majority of scripts. It provides a simple interface to install the following types of applications:
