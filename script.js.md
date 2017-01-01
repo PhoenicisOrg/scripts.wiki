@@ -93,6 +93,7 @@ new SteamScript()
         wine.crypt32();
         wine.d3dx9();
     })
+```
 
 ### Wine settings
 Specific wine version:
