@@ -27,3 +27,4 @@ Operating systems for which the script is in beta. Should be set if you are unsu
 The application can be downloaded for free (free as in beer).
 
 ### requiresNoCD
+Application cannot work without patching the original protection. It may be illegal to install it depending on your country.
