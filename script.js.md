@@ -115,7 +115,7 @@ The frame for a custom script looks like this:
 include(["Functions", "Engines", "Wine"]);
 include(["Functions", "Shortcuts", "Wine"]);
 
-var application = "Application name"
+var application = "application name"
 
 var setupWizard = SetupWizard(application);
 
@@ -134,7 +134,7 @@ new WineShortcut()
     .name(application)
     .prefix(application)
     .search("application.exe")
-    .miniature(["category", "application"])
+    .miniature(["category", application])
     .create();
 
 setupWizard.close();
