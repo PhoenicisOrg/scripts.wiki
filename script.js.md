@@ -31,15 +31,16 @@ new SteamScript()
 ```
 
 This script will install the game for the category "Games" and create a shortcut for 
-`Steam.exe steam://rungameid/265890`.
-
+```
+Steam.exe -silent -applaunch 265890
+```
 If you need a different category, use:
 ```javascript
     .catgory("Category") 
 ```
 For a different shortcut (e.g. if you want to pass arguments):
 ```javascript
-    .executable("Steam.exe", ["-applaunch", 123456, "-someArgument"]) 
+    .executable("Steam.exe", ["-silent", "-applaunch", 123456, "-someArgument"]) 
 ```
 ## InstallerScript
 A basic script looks like:
@@ -85,7 +86,7 @@ By default, the `.executable` runs the application without arguments. If you nee
 
 For example, for a steam game:
 ```javascript
-    .executable("Steam.exe", ["-applaunch", 123456, "-someArgument"]) 
+    .executable("Steam.exe", ["-silent", "-applaunch", 123456, "-someArgument"]) 
 ```
 
 ### Pre/Post install hooks
