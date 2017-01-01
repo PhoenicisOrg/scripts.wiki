@@ -5,6 +5,8 @@ The QuickScript should be sufficient for the vast majority of scripts. It provid
 * Steam game (SteamScript)
 * .zip file (ZipScript)
 
+QuickScripts use the latest stable wine version by default (recommended).
+
 ## SteamScript
 A basic script looks like:
 
@@ -65,3 +67,29 @@ new ZipScript()
     .executable("Application.exe")                  // exe name (for the shortcut)
     .go();
 ```
+
+## Advanced
+This section describes some advanced methods which give you more possibilities to control your script.
+
+### Executable arguments
+By default, the `.executable` runs the application without arguments. If you need arguments, pass an array as second parameter.
+
+For example, for a steam game:
+```javascript
+    .executable("Steam.exe", ["-applaunch", 123456, "-someArgument"]) 
+```
+
+### Pre/Post install hooks
+With the pre/post install hooks, you can specify a function which is executed before/after the installation. This is especially useful to set DLL overrides.
+
+For example, in the script for "Assassin’s Creed: Brotherhood":
+```javascript
+include(["Functions", "Verbs", "d3dx9"]);
+include(["Functions", "Verbs", "crypt32"]);
+
+new SteamScript()
+         ...
+    .preInstall(function(wine) {
+        wine.crypt32();
+        wine.d3dx9();
+    })
