@@ -19,7 +19,9 @@ new SteamScript()
     .go();
 ```
 
-This script will install the game for the category "Games" and create a shortcut for `Steam.exe steam://rungameid/265890`.
+This script will install the game for the category "Games" and create a shortcut for 
+`Steam.exe steam://rungameid/265890`.
+
 If you need a different category, use:
 ```javascript
     .catgory("Category") 
