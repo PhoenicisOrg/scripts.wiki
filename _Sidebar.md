@@ -4,4 +4,5 @@
      * [script.js](https://github.com/PlayOnLinux/Scripts/wiki/script.js)
 * Functions
      * [Verbs](https://github.com/PlayOnLinux/Scripts/wiki/Verbs)
+* [SetupWizard](https://github.com/PlayOnLinux/Scripts/wiki/SetupWizard)
 * [Best practices](https://github.com/PlayOnLinux/Scripts/wiki/Best-practices)
