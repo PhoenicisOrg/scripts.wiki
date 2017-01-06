@@ -4,7 +4,7 @@ __Content__
 * [Create](#create)
 * [Presentation](#presentation)
 * [License](#license)
-* [Show a Message](#show-a-message)
+* [Show a message](#show-a-message)
 * [Query user input](#query-user-input)
 * [Show progress](#show-progress)
 * [Close](#close)
