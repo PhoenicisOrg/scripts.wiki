@@ -21,8 +21,6 @@ setupWizard.presentation(application, editor, applicationHomepage, scriptAuthor)
 ```
 
 ## License
-There are several possibilities to show a licence.
-
 Message + license file:
 ```javascript
 setupWizard.licenceFile(message, filePath);
