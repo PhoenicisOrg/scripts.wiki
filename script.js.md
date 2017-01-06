@@ -1,7 +1,8 @@
 __Content__
 * [QuickScript](#quickscript)
      * [SteamScript](#steamscript)
-     * [InstallerScript](#installerscript)
+     * [LocalInstallerScript](#localinstallerscript)
+     * [OnlineInstallerScript](#onlineinstallerscript)
      * [ZipScript](#zipscript)
      * [Advanced](#advanced)
 * [Custom script](#custom-script)
@@ -10,7 +11,8 @@ __Content__
 # QuickScript
 
 The QuickScript should be sufficient for the vast majority of scripts. It provides a simple interface to install the following types of applications:
-* Windows executable (InstallerScript)
+* Local Windows executable (LocalInstallerScript)
+* Online Windows executable (OnlineInstallerScript)
 * Steam game (SteamScript)
 * .zip file (ZipScript)
 
@@ -42,13 +44,34 @@ For a different shortcut (e.g. if you want to pass arguments):
 ```javascript
     .executable("Steam.exe", ["-silent", "-applaunch", 123456, "-someArgument"]) 
 ```
-## InstallerScript
+
+## LocalInstallerScript
+Installs a local Windows executable. Shows a setup window [browse step](https://github.com/PlayOnLinux/Scripts/wiki/SetupWizard#query-user-input) to query the executable.
+
 A basic script looks like:
 
 ```javascript
-include(["Functions", "QuickScript", "InstallerScript"]);
+include(["Functions", "QuickScript", "LocalInstallerScript"]);
 
-new InstallerScript()
+new LocalInstallerScript()
+    .name("Application-Name")                       // name of the application
+    .editor("Editor")                               // editor of the application
+    .applicationHomepage("http://www.someurl.com")  // application homepage
+    .author("Forename Surname")                     // author of this script (you)
+    .category("Category")                           // category
+    .executable("Application.exe")                  // exe name (for the shortcut)
+    .go();
+```
+
+## OnlineInstallerScript
+Downloads and installs a Windows executable.
+
+A basic script looks like:
+
+```javascript
+include(["Functions", "QuickScript", "OnlineInstallerScript"]);
+
+new OnlineInstallerScript()
     .name("Application-Name")                       // name of the application
     .editor("Editor")                               // editor of the application
     .applicationHomepage("http://www.someurl.com")  // application homepage
