@@ -90,7 +90,7 @@ For example, for a steam game:
 ```
 
 ### Pre/Post install hooks
-With the pre/post install hooks, you can specify a function which is executed before/after the installation. The function receives a wine object and the setup wizard. By default, the pre/post install hooks do nothing.
+With the pre/post install hooks, you can specify a function which is executed before/after the installation. The function receives a wine object and the [setup wizard](https://github.com/PlayOnLinux/Scripts/wiki/SetupWizard). By default, the pre/post install hooks do nothing.
 
 These hooks are especially useful to set DLL overrides.
 You can find the complete list of available verbs [here](https://github.com/PlayOnLinux/Scripts/tree/master/Functions/Verbs).
