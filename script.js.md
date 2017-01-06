@@ -46,7 +46,7 @@ For a different shortcut (e.g. if you want to pass arguments):
 ```
 
 ## LocalInstallerScript
-Installs a local Windows executable. Shows a setup window [browse step](https://github.com/PlayOnLinux/Scripts/wiki/SetupWizard#query-user-input#file) to query the executable.
+Installs a local Windows executable. Shows a setup window [browse step](https://github.com/PlayOnLinux/Scripts/wiki/SetupWizard#file) to query the executable.
 
 A basic script looks like:
 
