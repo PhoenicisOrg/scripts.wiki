@@ -40,3 +40,10 @@ new CabExtract()
     .to("path/to/directory")    // often: this.system32directory()
     .extract();
 ```
+
+### DLL Overrides
+```javascript
+this.overrideDLL()
+    .set("native, builtin", ["dll1.dll", "dll2.dll"])
+    .do();
+```
