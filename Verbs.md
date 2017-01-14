@@ -30,7 +30,7 @@ To install the downloaded `Resource`:
 this.run(setupFile, ["arg1", "arg2"])
         .wait("Please wait while {0} is installed ...".format("Verb"));
 ```
-If possible, perform a silent installation. Many installers provide parameters like `"/q"`, `"/S"`, `"-silent"` etc. to do so.
+If possible, perform a silent installation. Many installers provide parameters like `/q`, `/S`, `-silent` etc. to do so.
 
 ### CabExtract
 Sometimes, it is necessary to extract files from the download instead of installing it directly. You can do that with `CabExtract`:
