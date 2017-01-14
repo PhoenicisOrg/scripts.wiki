@@ -1,4 +1,31 @@
-### Writing a new verb
+## Writing a new verb
 Probably, the verb you want to add has already been implemented somewhere else. Take that as an example:
 * [winetricks](https://github.com/Winetricks/winetricks/blob/master/src/winetricks)
 * [playonlinux.com search](https://www.playonlinux.com/en/forums.html)
+
+Create a new folder in `Functions/Verbs` and add a `script.js`. The `script.js` must contain a function like this:
+```javascript
+Wine.prototype.physx = function() {
+    ...
+    return this;
+}
+```
+
+The verb extends `Wine`. You can therefore access `Ẁine` methods via `this`.
+
+### Resource
+To download a file, use `Resource`:
+```javascript
+var setupFile = new Resource()
+    .wizard(this._wizard)
+    .url("http://url/file.exe")
+    .checksum("sha1sum")
+    .name("file.exe")
+    .get();
+```
+
+To install the downloaded `Resource`:
+```javascript
+this.run(setupFile, ["arg1", "arg2"])
+        .wait("Please wait while {0} is installed ...".format("Verb"));
+```
