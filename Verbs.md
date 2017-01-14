@@ -46,6 +46,8 @@ It is also possible to pass additional parameters to the `extract()`, e.g.
     .extract(["-L", "-F", "*d3dx9*x86*"]);
 ```
 
+If you extract many files, don't forget to add a progress bar like it is done for [d3dx9](https://github.com/PlayOnLinux/Scripts/blob/master/Functions/Verbs/d3dx9/script.js).
+
 ### DLL Overrides
 ```javascript
 this.overrideDLL()
