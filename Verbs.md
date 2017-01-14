@@ -5,7 +5,7 @@ Probably, the verb you want to add has already been implemented somewhere else. 
 
 Create a new folder in `Functions/Verbs` and add a `script.js`. The `script.js` must contain a function like this:
 ```javascript
-Wine.prototype.physx = function() {
+Wine.prototype.verb = function() {
     ...
     return this;
 }
