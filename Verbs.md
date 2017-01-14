@@ -20,6 +20,7 @@ var setupFile = new Resource()
     .wizard(this._wizard)
     .url("http://url/file.exe")
     .checksum("sha1sum")
+    .algorithm("SHA" / "MD5") // optional: default is "SHA"
     .name("file.exe")
     .get();
 ```
