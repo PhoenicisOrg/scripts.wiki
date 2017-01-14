@@ -43,7 +43,7 @@ new CabExtract()
 
 It is also possible to pass additional parameters to the `extract()`, e.g.
 ```javascript
-.extract(["-L", "-F", "*d3dx9*x86*"]);
+    .extract(["-L", "-F", "*d3dx9*x86*"]);
 ```
 
 ### DLL Overrides
