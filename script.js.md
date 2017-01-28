@@ -36,6 +36,10 @@ This script will install the game for the category "Games" and create a shortcut
 ```
 Steam.exe -silent -applaunch 265890
 ```
+To disable the game overlay:
+```javascript
+    .gameOverlay(false)
+```
 If you need a different category, use:
 ```javascript
     .catgory("Category") 
