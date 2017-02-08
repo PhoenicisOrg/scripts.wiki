@@ -7,4 +7,4 @@ This file describes the application.
 }
 ```
 
-The `description` supports HTML (see [Photofiltre](https://github.com/PlayOnLinux/Scripts/blob/master/Graphics/Photofiltre/application.json).
+The `description` supports HTML (see [Photofiltre](https://github.com/PlayOnLinux/Scripts/blob/master/Graphics/Photofiltre/application.json)).
