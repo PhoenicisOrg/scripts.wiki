@@ -63,6 +63,8 @@ var userFilePath = setupWizard.browse(message, directoryPath, ["txt", "pdf"]);
 Show a menu with items to select from:
 ```javascript
 var userChoice = setupWizard.menu(message, ["option1", "option2"]);
+var selectedText = userChoice.text;
+var selectedIndex = userChoice.index;
 ```
 
 ## Show progress
