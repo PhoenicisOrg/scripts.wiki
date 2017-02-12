@@ -67,6 +67,11 @@ var selectedText = userChoice.text;
 var selectedIndex = userChoice.index;
 ```
 
+Show a menu with a default option:
+```javascript
+var userChoice = setupWizard.menu(message, ["option1", "option2"], "option2");
+```
+
 ## Show progress
 For a spinning wheel:
 ```javascript
