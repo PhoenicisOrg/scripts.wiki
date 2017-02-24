@@ -144,7 +144,7 @@ Specific wine version:
 Specific windows version:
 ```javascript
     .preInstall(function(wine, wizard) {
-        wine.windowsVersion("win7")
+        wine.windowsVersion("win7");
     })
 ```
 Specific wine architecture ("x86" or "amd64"):
