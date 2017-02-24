@@ -137,19 +137,23 @@ new SteamScript()
 The wizard can be used to show additional setup pages (e.g. to query a file path).
 
 ### Wine settings
+Specific distribution ("upstream" or "staging"):
+```javascript
+    .wineDistribution("staging")
+```
 Specific wine version:
 ```javascript
     .wineVersion("1.9.23")
+```
+Specific wine architecture ("x86" or "amd64"):
+```javascript
+    .wineArchitecture("x86")
 ```
 Specific windows version:
 ```javascript
     .preInstall(function(wine, wizard) {
         wine.windowsVersion("win7");
     })
-```
-Specific wine architecture ("x86" or "amd64"):
-```javascript
-    .wineArchitecture("x86")
 ```
 
 # Custom script
