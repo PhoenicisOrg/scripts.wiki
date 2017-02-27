@@ -3,6 +3,7 @@ __Content__
      * [SteamScript](#steamscript)
      * [LocalInstallerScript](#localinstallerscript)
      * [OnlineInstallerScript](#onlineinstallerscript)
+     * [CustomInstallerScript](#custominstallerscript)
      * [ZipScript](#zipscript)
      * [Advanced](#advanced)
 * [Custom script](#custom-script)
