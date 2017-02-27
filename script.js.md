@@ -91,7 +91,7 @@ new OnlineInstallerScript()
 ## CustomInstallerScript
 Executes a custom installation command:
 ```javascript
-include(["Functions", "QuickScript", "OnlineInstallerScript"]);
+include(["Functions", "QuickScript", "CustomInstallerScript"]);
 
 new CustomInstallerScript()
     .name("Application-Name")                                           // name of the application
