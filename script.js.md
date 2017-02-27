@@ -87,6 +87,24 @@ new OnlineInstallerScript()
     .go();
 ```
 
+## CustomInstallerScript
+Executes a custom installation command:
+```javascript
+include(["Functions", "QuickScript", "OnlineInstallerScript"]);
+
+new CustomInstallerScript()
+    .name("Application-Name")                                           // name of the application
+    .editor("Editor")                                                   // editor of the application
+    .applicationHomepage("http://www.someurl.com")                      // application homepage
+    .author("Forename Surname")                                         // author of this script (you)
+    .installationCommand(function(wizard) {                             // function specifying the installation command
+        return {command: "msiexec", args: ["/i", "C://app.msi"]};
+    })
+    .category("Category")                                               // category
+    .executable("Application.exe")                                      // exe name (for the shortcut)
+    .go();
+```
+
 ## ZipScript
 A basic script looks like:
 
