@@ -7,4 +7,6 @@ This file describes the application.
 }
 ```
 
+If the application name contains ®, ™ or the like, you should use it here.
+
 The `description` supports HTML (see [Photofiltre](https://github.com/PlayOnLinux/Scripts/blob/master/Graphics/Photofiltre/application.json)).
