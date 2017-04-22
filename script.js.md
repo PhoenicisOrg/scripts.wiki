@@ -1,6 +1,7 @@
 __Content__
 * [QuickScript](#quickscript)
      * [SteamScript](#steamscript)
+     * [UplayScript](#uplayscript)
      * [LocalInstallerScript](#localinstallerscript)
      * [OnlineInstallerScript](#onlineinstallerscript)
      * [CustomInstallerScript](#custominstallerscript)
@@ -49,6 +50,22 @@ For a different shortcut (e.g. if you want to pass arguments):
 ```javascript
     .executable("Steam.exe", ["-silent", "-applaunch", 123456, "-someArgument"]) 
 ```
+
+## UplayScript
+A basic script looks like:
+
+```javascript
+include(["Functions", "QuickScript", "UplayScript"]);
+
+new UplayScript()
+    .name("A Game")                                 // name of the game
+    .editor("The developer")                        // editor of the game (see Steam store: developer)
+    .applicationHomepage("http://www.someurl.com")  // application homepage
+    .author("Forename Surname")                     // author of this script (you)
+    .appId(123456)                                  // Uplay application ID
+    .go();
+```
+You can determine the app ID by starting the download and checking the folders in `Ubisoft/Ubisoft Game Launcher/data/`.
 
 ## LocalInstallerScript
 Installs a local Windows executable. Shows a setup window [browse step](https://github.com/PlayOnLinux/Scripts/wiki/SetupWizard#file) to query the executable.
