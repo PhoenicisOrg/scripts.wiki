@@ -23,6 +23,11 @@ Operating systems which the script is known to work with. Can be:
 ### testingOperatingSystems
 Operating systems for which the script is in beta. Should be set if you are unsure that the script will run properly for everybody (like if it requires a huge amount of hack, or if it is not compatible with a any graphics cards, etc...). Takes the same values as [compatibleOperatingSystems](#compatibleOperatingSystems).
 
+Must be a subset of `compatibleOperatingSystems`, i.e. 
+* compatible does not contain "LINUX": app is not compatible with Linux at all
+* compatible contains "LINUX" and testing does not contain "LINUX": app is fully compatible with Linux
+* compatible contains "LINUX" and testing contains "LINUX": app is compatible with Linux, but beta
+
 ### free
 The application can be downloaded for free (free as in beer).
 
