@@ -232,3 +232,5 @@ To print debug output, simply use:
 ```javascript
 print("Debug output");
 ```
+
+You can also use JavaScript debugging in your IDE (e.g. with [IntelliJ IDEA](https://blog.jetbrains.com/idea/2014/03/debugger-for-jdk8s-nashorn-javascript-in-intellij-idea-13-1/))
