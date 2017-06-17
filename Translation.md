@@ -16,3 +16,4 @@ Steps:
     ```bash
     msgcat --properties-output i18n/de.po -o i18n/Messages_de.properties
     ```
+* Create a pull request with the `.pot`, `.po` and `.properties`
