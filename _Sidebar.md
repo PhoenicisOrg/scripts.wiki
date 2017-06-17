@@ -5,4 +5,5 @@
 * [Functions](https://github.com/PlayOnLinux/Scripts/wiki/Functions)
      * [Verbs](https://github.com/PlayOnLinux/Scripts/wiki/Verbs)
 * [SetupWizard](https://github.com/PlayOnLinux/Scripts/wiki/SetupWizard)
+* [Translation](https://github.com/PlayOnLinux/Scripts/wiki/Translation)
 * [Best practices](https://github.com/PlayOnLinux/Scripts/wiki/Best-practices)
