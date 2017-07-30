@@ -6,7 +6,7 @@ This file describes the script.
 	"compatibleOperatingSystems": ["MACOSX", "LINUX"],
 	"testingOperatingSystems": [],
 	"free": true,
-	"requiresNoCD": false
+	"requiresPatch": false
 }
 ```
 
@@ -31,5 +31,5 @@ Must be a subset of `compatibleOperatingSystems`, i.e.
 ### free
 The application can be downloaded for free (free as in beer).
 
-### requiresNoCD
+### requiresPatch
 Application cannot work without patching the original protection. It may be illegal to install it depending on your country.
