@@ -24,7 +24,7 @@ QuickScripts use the latest stable wine version by default (recommended).
 A basic script looks like:
 
 ```javascript
-include(["Functions", "QuickScript", "SteamScript"]);
+include(["Engines", "Wine", "QuickScript", "SteamScript"]);
 
 new SteamScript()
     .name("A Game")              // name of the game
@@ -55,7 +55,7 @@ For a different shortcut (e.g. if you want to pass arguments):
 A basic script looks like:
 
 ```javascript
-include(["Functions", "QuickScript", "UplayScript"]);
+include(["Engines", "Wine", "QuickScript", "UplayScript"]);
 
 new UplayScript()
     .name("A Game")                                 // name of the game
@@ -73,7 +73,7 @@ Installs a local Windows executable. Shows a setup window [browse step](https://
 A basic script looks like:
 
 ```javascript
-include(["Functions", "QuickScript", "LocalInstallerScript"]);
+include(["Engines", "Wine", "QuickScript", "LocalInstallerScript"]);
 
 new LocalInstallerScript()
     .name("Application-Name")                       // name of the application
@@ -91,7 +91,7 @@ Downloads and installs a Windows executable.
 A basic script looks like:
 
 ```javascript
-include(["Functions", "QuickScript", "OnlineInstallerScript"]);
+include(["Engines", "Wine", "QuickScript", "OnlineInstallerScript"]);
 
 new OnlineInstallerScript()
     .name("Application-Name")                       // name of the application
@@ -108,7 +108,7 @@ new OnlineInstallerScript()
 ## CustomInstallerScript
 Executes a custom installation command:
 ```javascript
-include(["Functions", "QuickScript", "CustomInstallerScript"]);
+include(["Engines", "Wine", "QuickScript", "CustomInstallerScript"]);
 
 new CustomInstallerScript()
     .name("Application-Name")                                           // name of the application
@@ -127,7 +127,7 @@ new CustomInstallerScript()
 A basic script looks like:
 
 ```javascript
-include(["Functions", "QuickScript", "ZipScript"]);
+include(["Engines", "Wine", "QuickScript", "ZipScript"]);
 
 new ZipScript()
     .name("Application-Name")                       // name of the application
@@ -156,12 +156,12 @@ For example, for a steam game:
 With the pre/post install hooks, you can specify a function which is executed before/after the installation. The function receives a wine object and the [setup wizard](https://github.com/PlayOnLinux/Scripts/wiki/SetupWizard). By default, the pre/post install hooks do nothing.
 
 These hooks are especially useful to set DLL overrides.
-You can find the complete list of available verbs [here](https://github.com/PlayOnLinux/Scripts/tree/master/Functions/Verbs).
+You can find the complete list of available verbs [here](https://github.com/PlayOnLinux/Scripts/tree/master/Engines/Wine/Verbs).
 
 For example, in the script for "Assassin’s Creed: Brotherhood":
 ```javascript
-include(["Functions", "Verbs", "d3dx9"]);
-include(["Functions", "Verbs", "crypt32"]);
+include(["Engines", "Wine", "Verbs", "d3dx9"]);
+include(["Engines", "Wine", "Verbs", "crypt32"]);
 
 new SteamScript()
          ...
@@ -197,8 +197,8 @@ If the QuickScript is not sufficient for you, you can still write a custom scrip
 
 The frame for a custom script looks like this:
 ```javascript
-include(["Functions", "Engines", "Wine"]);
-include(["Functions", "Shortcuts", "Wine"]);
+include(["Engines", "Wine", "Engines", "Wine"]);
+include(["Engines", "Wine", "Shortcuts", "Wine"]);
 
 var application = "application name"
 
@@ -225,7 +225,7 @@ new WineShortcut()
 setupWizard.close();
 ```
 
-You can take [Internet Explorer 7.0](https://github.com/PlayOnLinux/Scripts/blob/master/Internet/Internet%20Explorer%207.0/Online/script.js) as an example.
+You can take [Internet Explorer 7.0](https://github.com/PlayOnLinux/Scripts/blob/master/Applications/Internet/Internet%20Explorer%207.0/Online/script.js) as an example.
 
 # Debug
 To print debug output, simply use:
