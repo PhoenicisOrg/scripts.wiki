@@ -1,9 +1,11 @@
+The following text describes Verbs for the example of the Wine engine.
+
 ## Writing a new verb
 Probably, the verb you want to add has already been implemented somewhere else. Take that as an example:
 * [winetricks](https://github.com/Winetricks/winetricks/blob/master/src/winetricks)
 * [playonlinux.com search](https://www.playonlinux.com/en/forums.html)
 
-Create a new folder in `Functions/Verbs` and add a `script.js`. The `script.js` must contain a function like this:
+Create a new folder in `Engines/Wine/Verbs` and add a `script.js`. The `script.js` must contain a function like this:
 ```javascript
 Wine.prototype.verb = function() {
     ...
@@ -47,7 +49,7 @@ It is also possible to pass additional parameters to the `extract()`, e.g.
     .extract(["-L", "-F", "*d3dx9*x86*"]);
 ```
 
-If you extract many files, don't forget to add a progress bar like it is done for [d3dx9](https://github.com/PlayOnLinux/Scripts/blob/master/Functions/Verbs/d3dx9/script.js).
+If you extract many files, don't forget to add a progress bar like it is done for [d3dx9](https://github.com/PlayOnLinux/Scripts/blob/master/Engines/Wine/Verbs/d3dx9/script.js).
 
 ### DLL Overrides
 ```javascript
