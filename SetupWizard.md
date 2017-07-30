@@ -84,7 +84,7 @@ var progressBar = setupWizard.progressBar(message);
 progressBar.setText(text);
 progressBar.setProgressPercentage(0.);
 ```
-You can find an example for the progress bar usage in the [corefonts verb](https://github.com/PlayOnLinux/Scripts/blob/master/Functions/Verbs/corefonts/script.js).
+You can find an example for the progress bar usage in the [corefonts verb](https://github.com/PlayOnLinux/Scripts/blob/master/Engines/Wine/Verbs/corefonts/script.js).
 
 ## Close
 Don't forget to close the SetupWizard when the installation is finished:
