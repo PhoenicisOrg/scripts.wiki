@@ -3,7 +3,7 @@
      * [script.json](https://github.com/PlayOnLinux/Scripts/wiki/script.json)
      * [script.js](https://github.com/PlayOnLinux/Scripts/wiki/script.js)
 * [Utils](https://github.com/PlayOnLinux/Scripts/wiki/Utils)
-     * [Verbs](https://github.com/PlayOnLinux/Scripts/wiki/Verbs)
+* [Verbs](https://github.com/PlayOnLinux/Scripts/wiki/Verbs)
 * [SetupWizard](https://github.com/PlayOnLinux/Scripts/wiki/SetupWizard)
 * [Translation](https://github.com/PlayOnLinux/Scripts/wiki/Translation)
 * [Best practices](https://github.com/PlayOnLinux/Scripts/wiki/Best-practices)
