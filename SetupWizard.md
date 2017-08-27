@@ -11,7 +11,18 @@ __Content__
 
 ## Create
 ```javascript
-var setupWizard = SetupWizard(applicationName);
+var setupWizard = SetupWizard(InstallationType.APPS, applicationName, miniature);
+```
+or
+```javascript
+var setupWizard = SetupWizard(InstallationType.ENGINES, applicationName, miniature);
+```
+
+The miniature can be retrieved like:
+```Javascript
+var appsManager = Bean("repositoryManager");
+var application = appsManager.getApplication(["Applications", "Development", "Notepad++"]);
+var miniature = application.getMainMiniature();
 ```
 
 ## Presentation
