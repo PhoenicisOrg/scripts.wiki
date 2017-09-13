@@ -181,6 +181,10 @@ Specific wine version:
 ```javascript
     .wineVersion("1.9.23")
 ```
+You can also use variables for the wine version:
+* LATEST_DEVELOPMENT_VERSION
+* LATEST_STAGING_VERSION
+
 Specific wine architecture ("x86" or "amd64"):
 ```javascript
     .wineArchitecture("x86")
