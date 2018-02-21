@@ -196,6 +196,16 @@ Specific windows version:
     })
 ```
 
+### Registry
+If the script requires a special registry setting, there are 2 options:
+1. If the setting is something which could be useful for other scripts as well, extend the [Wine script](https://github.com/PhoenicisOrg/Scripts/blob/master/Engines/Wine/Engine/Object/script.js) (compare e.g. Wine.prototype.nativeApplication).
+
+2. If the setting is special for this script, use a registry file. Create a `registry.reg` in `<scriptname>/resources` (see [IE6](https://github.com/PhoenicisOrg/Scripts/blob/master/Applications/Internet/Internet%20Explorer%206.0/resources/ie6.reg)) and apply this in `pre/postInstall()` via
+```Javascript
+var registrySettings = new AppResource().application([TYPE_ID, CATEGORY_ID, APPLICATION_ID]).get("registry.reg");
+wine.regedit().patch(registrySettings);
+```
+
 # Custom script
 If the QuickScript is not sufficient for you, you can still write a custom script which will give you control over the complete installation process.
 
