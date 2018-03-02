@@ -1,19 +1,6 @@
-Steps:
-* Generate the `.pot`:
-    ```bash
-   i18n/update_translations.py
-    ```
-* Create a `.po`:
-    ```bash
-    msginit -i i18n/keys.pot -o i18n/de.po
-    ```
-    or update existing `.po`:
-    ```bash
-    msgmerge -U i18n/de.po i18n/keys.pot
-    ```
-* Translate
-* Generate `.properties`
-    ```bash
-    msgcat --properties-output i18n/de.po -o i18n/Messages_de.properties
-    ```
-* Create a pull request with the `.pot`, `.po` and `.properties`
+Travis ensures that the translation files are kept up-to-date.
+
+However, the `.po` must be created once for a new language:
+```bash
+msginit -i i18n/keys.pot -o i18n/de.po
+```
